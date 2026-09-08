@@ -51,8 +51,8 @@ Instalación
 
 1. Clonar el repositorio:
       bash
-   git clone [https://github.com/TU_USUARIO/TU_REPOSITORIO.git](https://github.com/TU_USUARIO/TU_REPOSITORIO.git)
-   cd TU_REPOSITORIO
+   git clone [https://github.com/SergioLujan7/qa-project-Urban-Grocers-app-es.git](https://github.com/SergioLujan7/qa-project-Urban-Grocers-app-es.git)
+   cd qa-project-Urban-Grocers-app-es
 2. Instalar las dependencias requeridas:
 Asegúrate de tener Python 3 instalado. Luego, ejecuta:
 Bash
